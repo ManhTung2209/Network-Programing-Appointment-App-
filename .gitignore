@@ -1,0 +1,45 @@
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Executables
+*.exe
+*.out
+server_app
+AppointmentClient
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# Build directories
+build/
+*/build/
+
+# IDEs
+.vscode/
+.idea/
+*.user
+
+# Runtime data & Logs
+*.log
+*.tmp
+notifications.txt
+notifications.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
